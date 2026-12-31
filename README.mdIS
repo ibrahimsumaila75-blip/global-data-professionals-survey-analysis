@@ -1,0 +1,38 @@
+# Global Data Professionals Survey Analysis (2022)
+
+## Project Overview
+This project explores the 2022 Global Data Professionals Survey using Microsoft Power BI. It analyses 630 survey responses to identify patterns in workforce demographics, geographical distribution, programming language preferences and employment-related measures.
+
+## Project Objectives
+- Analyse respondent demographics.
+- Explore geographical representation.
+- Examine programming language preferences.
+- Review job satisfaction and work-life balance measures.
+- Compare average annual salaries across data-related job titles.
+- Develop a professional Power BI dashboard.
+
+## Tools Used
+- Microsoft Power BI
+- Power Query and DAX (where applicable)
+- Microsoft Word for analytical documentation
+
+## Key Findings
+- Total respondents: 630.
+- Average age: 29.87 years.
+- Python was the most frequently reported programming language (420 respondents).
+- The United States had the largest individual country representation (261 respondents).
+- Male respondents represented 74.29% of the survey sample.
+
+## Project Deliverables
+- Power BI dashboard (.pbix)
+- Dashboard preview (PDF)
+- Detailed analytical report (Word/PDF)
+- Portfolio summary (Word/PDF)
+
+## Project Skills
+Data Analysis | Exploratory Data Analysis | Data Visualisation | Power BI | Dashboard Development | Analytical Reporting
+
+## Conclusion
+The project demonstrates how survey data can be transformed into meaningful insights through data analysis and business intelligence visualisation.
+
+**Note:** Findings describe the survey respondents and should not be generalised to the entire global data workforce.
